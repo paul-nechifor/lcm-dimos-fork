@@ -3,9 +3,9 @@ requires = ["scikit-build-core"]
 build-backend = "scikit_build_core.build"
 
 [project]
-name = "lcm"
-version = "1.5.2"
-description = "Lightweight Communication and Marshalling"
+name = "lcm-dimos-fork"
+version = "1.5.2.post1"
+description = "Lightweight Communication and Marshalling (temporary dimos fork of lcm 1.5.2 with the lcm-proj/lcm#621 unsubscribe-from-handler segfault fix; imports as `lcm`)"
 readme = "README.md"
 requires-python = ">=3.7"
 classifiers = [
